@@ -10,7 +10,7 @@ from io import BytesIO
 from tensorflow.keras.applications import MobileNetV2
 import pandas as pd
 
-model = tf.keras.models.load_model('model.h5')  #add model
+model = tf.keras.models.load_model('model1.h5')  #add model
 feature_extractor = MobileNetV2(include_top=False, input_shape=(224, 224, 3), pooling='avg')
 
 class_labels = ['Bacterial_Blight', 'Fussarium_wilt', 'Healthy', 'red_leaf']
